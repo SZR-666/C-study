@@ -1,0 +1,5 @@
+﻿  add.c
+  test.c
+  正在生成代码...
+  LINK : 没有找到 C:\Users\11382\Desktop\C语言\test3\x64\Debug\test3.exe 或上一个增量链接没有生成它；正在执行完全链接
+  test3.vcxproj -> C:\Users\11382\Desktop\C语言\test3\x64\Debug\test3.exe
